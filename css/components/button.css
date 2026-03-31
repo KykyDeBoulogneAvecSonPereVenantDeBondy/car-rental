@@ -1,0 +1,46 @@
+/* STYLE DU BOUTON */
+.btn-blue {
+  /* Dégradé bleu */
+  background: linear-gradient(135deg, #4A90E2, #357ABD);
+  color: white;
+
+  /* Taille et forme */
+  padding: 14px 28px;
+  border-radius: 30px;
+
+  /* Texte */
+  font-weight: 600;
+  font-size: 16px;
+
+  /* Ombre pour effet “flottant” */
+  box-shadow: 0px 8px 20px rgba(74, 144, 226, 0.3);
+
+  /* Animation fluide */
+  transition: all 0.3s ease;
+
+  /* Centre le bouton */
+  display: block;
+  width: fit-content;
+  margin: 20px auto;
+}
+
+/* EFFET AU SURVOL */
+.btn-blue:hover {
+  /* Couleur plus foncée */
+  background: linear-gradient(135deg, #357ABD, #2C5EA8);
+
+  /* Léger mouvement + zoom */
+  transform: translateY(-3px) scale(1.03);
+
+  /* Ombre plus forte */
+  box-shadow: 0px 15px 30px rgba(74, 144, 226, 0.4);
+}
+
+/* EFFET AU CLICK */
+.btn-blue:active {
+  /* Effet “pressé” */
+  transform: scale(0.97);
+
+  /* Ombre réduite */
+  box-shadow: 0px 5px 10px rgba(0,0,0,0.2);
+}
